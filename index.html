@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Water Reminder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Water Reminder</h1>
+    <p id="count"></p>
+    <progress id="bar" value="0"></progress>
+    <button id="drink">I drank a glass</button>
+    <button id="undo">Undo</button>
+
+    <label>Daily goal (glasses)
+      <input id="goal" type="number" min="1" max="20">
+    </label>
+    <label>Remind me every (minutes)
+      <input id="minutes" type="number" min="1" max="240" value="60">
+    </label>
+    <button id="start">Start reminders</button>
+    <p id="message" role="status"></p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
